@@ -1,0 +1,57 @@
+Dear. professor K. Saaskilahti
+
+
+I was trying to studying the mean free path of phonon by lammps and had a trouble to do it.
+
+In the mean time, I finally found your research.
+
+Thankfully,  you shared your work at https://github.com/ksaaskil/shc-python-tools
+
+I have studied your papers in the github.
+
+Could I ask something for your works?
+
+
+
+
+[1] In your paper,  Phys. Rev. B 91, 115426 (2015)
+
+You used the nondimension  quantity. but I would like to get the mean free path(MFP) of real unit (e.g. nm or  Å )
+
+Is it possible to get the MFP of real uint by your code(you upload)?
+
+
+
+
+[2] Should I run your code only through the python ?
+
+I'm not familiar with python and, in our system, lammps could be run without python?
+
+but , in your description, the cell of amorphous Si looks be constructed by python code(silicon_example)
+
+could I run your work first by only using lammps to get the output and then can I use python code by the output from lammps? 
+
+If possible, which output file sould i calcuated from Lammps?
+
+
+
+
+[3] How can I change the target from to amorphous Si to the other material that I want to look for?
+
+What line shoud i change to do it?
+
+
+
+
+[4] getting the MFP from equation 
+image.png
+
+In this equation, q(w) is calculated from the code ? and M(w) is mode nuber at w then it just 3xmodes at the frequency?
+
+
+Thanks for your kindness to help to study MFP
+
+Could you please give some tips or reference or link to follow up your work ?
+
+
+Best regards
