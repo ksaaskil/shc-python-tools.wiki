@@ -55,3 +55,35 @@ Could you please give some tips or reference or link to follow up your work ?
 
 
 Best regards
+
+
+
+-----------------------------
+
+Dear Sue,
+
+thank you for your questions. It has been a long time since I have done research on this topic, so I'm not sure I can answer all your questions. I recommend you contact researchers who have more recently published works using this method.
+
+> [1] In your paper,  Phys. Rev. B 91, 115426 (2015)
+> You used the nondimension  quantity. but I would like to get the mean free path(MFP) of real unit (e.g. nm or  Å )
+> Is it possible to get the MFP of real uint by your code(you upload)?
+
+To get the dimensional quantity, you need to calculate the spectral heat current `q(w)` using, for example, the code in this repository. Then you scale that with k_b\Delta T to get the dimensionless transmission function. Once you have that as a function of length, you can calculate the MFP using Eq. (16).
+
+> [2] Should I run your code only through the python ?
+> I'm not familiar with python and, in our system, lammps could be run without python?
+> but , in your description, the cell of amorphous Si looks be constructed by python code(silicon_example)
+> could I run your work first by only using lammps to get the output and then can I use python code by the output from lammps? 
+> If possible, which output file sould i calcuated from Lammps?
+
+It is possible to calculate the heat current decomposition without invoking LAMMPS from Python. The heat current calculation requires (1) interatomic force constants, and (2) atomic velocities from simulation. You can calculate the force constants using any method you like, in this package they're calculated by invoking LAMMPS from Python. Please see the example how to output atomic velocities from your simulation.
+
+> [3] How can I change the target from to amorphous Si to the other material that I want to look for?
+> What line shoud i change to do it?
+
+You need to change many things. Please take a look at the example and try to understand how it works.
+
+> [4] getting the MFP from equation 
+> In this equation, q(w) is calculated from the code ? and M(w) is mode nuber at w then it just 3xmodes at the frequency?
+
+I don't quite understand the question. But yes, heat current decomposition q(w) can be calculated using this code. M(w) can be calculated using, for example, Green's function method.
