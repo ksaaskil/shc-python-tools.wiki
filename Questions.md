@@ -64,6 +64,8 @@ Dear Sue,
 
 thank you for your questions. It has been a long time since I have done research on this topic, so I'm not sure I can answer all your questions. I recommend you contact researchers who have more recently published works using this method.
 
+I recommend you create a new issue instead of using wiki. Like that, both you and I will get notification from all responses.
+
 > [1] In your paper,  Phys. Rev. B 91, 115426 (2015)
 > You used the nondimension  quantity. but I would like to get the mean free path(MFP) of real unit (e.g. nm or  Å )
 > Is it possible to get the MFP of real uint by your code(you upload)?
@@ -76,7 +78,7 @@ To get the dimensional quantity, you need to calculate the spectral heat current
 > could I run your work first by only using lammps to get the output and then can I use python code by the output from lammps? 
 > If possible, which output file sould i calcuated from Lammps?
 
-It is possible to calculate the heat current decomposition without invoking LAMMPS from Python. The heat current calculation requires (1) interatomic force constants, and (2) atomic velocities from simulation. You can calculate the force constants using any method you like, in this package they're calculated by invoking LAMMPS from Python. Please see the example how to output atomic velocities from your simulation.
+It is possible to calculate the heat current decomposition without invoking LAMMPS from Python. The heat current calculation requires (1) interatomic force constants, and (2) atomic velocities from simulation. You can calculate the force constants using any method you like, in this package they're calculated by invoking LAMMPS from Python. Please see the example how to output atomic velocities from your simulation. There are examples in [`resources`](https://github.com/ksaaskil/shc-python-tools/tree/master/tests/resources) folder. Your simulation should output a file that looks like `small.simu.vels.dat`. The script `compactify_vels.cpp` can be used to create a compact version of that, with output looking like `small.simu.vels.dat.compact`.
 
 > [3] How can I change the target from to amorphous Si to the other material that I want to look for?
 > What line shoud i change to do it?
