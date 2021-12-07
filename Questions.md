@@ -94,7 +94,7 @@ I don't quite understand the question. But yes, heat current decomposition q(w) 
 ----------------------------------------------
 Dear. professor K. Saaskilahti
 
-Thanks so much for your kine replies.
+Thanks so much for your kind replies.
 
 Your explanation would be good guides. 
 
