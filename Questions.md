@@ -89,3 +89,18 @@ You need to change many things. Please take a look at the example and try to und
 > In this equation, q(w) is calculated from the code ? and M(w) is mode nuber at w then it just 3xmodes at the frequency?
 
 I don't quite understand the question. But yes, heat current decomposition q(w) can be calculated using this code. M(w) can be calculated using, for example, Green's function method.
+
+
+----------------------------------------------
+Dear. professor K. Saaskilahti
+
+Thanks so much for your kine replies.
+
+Your explanation would be good guides. 
+
+As you mentioned, I think that I need to examine your work more detail.
+
+If I have additional questions after, is it okay to ask again in an issue section ?
+
+Thanks,
+Sue
