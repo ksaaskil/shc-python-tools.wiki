@@ -104,3 +104,11 @@ If I have additional questions after, is it okay to ask again in an issue sectio
 
 Thanks,
 Sue
+
+---
+Dear Sue,
+
+yes please, you can ask more questions in the Issues. Btw I'm not a Professor and you can just call me Kimmo :)
+
+Best regards,
+Kimmo
