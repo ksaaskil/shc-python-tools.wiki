@@ -114,48 +114,6 @@ Best regards,
 Kimmo
 
 ----------------------------------------------
-Dear. Kimmo
-
-After diligently reading your papers, I have tried to run your code.
-
-fortunately, in the example, I run silicon_example.py and then get quench.log and simu.log.
-
-However, After lammps work,  post processing might not worked I think. 
-
-I got the lammps results but, but there is no outputs like 'frequencies_and_currents'
-
-Do I need to run the other command to postprocessing except running ilicon_example.py ?
-
-And when the Si.data was gnerated, the unexpected line at the last was also generated like 
-
-Si.dat
-
-.
-.
-.
-
-Atoms
-
-1 1 52.16243 15.44906 0.26924
-
-2 1 99.31536 8.45127 0.85888
-
-.
-.
-.
-
-3942 1 192.94130 16.55724 9.24673
-
-3943 1 106.15726 12.66554 19.72106
-
- 1 7.15442 14.40222 2.90831        <<<<<<<  this line
-
-this line changes randomly whenever I run repeatedly code.
-Could you also experience this problems ?
-
-Thanks you
-Best regards
-
 
  
 
